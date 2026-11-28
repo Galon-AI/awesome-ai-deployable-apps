@@ -1,0 +1,36 @@
+name: Broken or outdated entry
+description: An entry has a dead link, a wrong build command or a wrong deploy folder.
+title: "[Entry]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **Never paste an API key, a token, a password or a private preview link here.** Security issues go to *Security › Report a vulnerability*, not to a public issue.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name of the entry, as written in the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - "The link is dead or moved"
+        - "The build command is wrong"
+        - "The deploy folder is wrong"
+        - "The license is wrong"
+        - "The project is no longer maintained"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: "What did you see, and what should the line say instead?"
+    validations:
+      required: true

@@ -1,0 +1,60 @@
+name: Suggest a template
+description: Propose an open-source template that builds to a static folder or a single function.
+title: "[Suggest]: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can also open a pull request directly: see CONTRIBUTING.md.
+  - type: input
+    id: link
+    attributes:
+      label: Repository link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build command and deploy folder
+      placeholder: npm run build -> dist
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: MIT
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - "Static sites and blogs"
+        - "Documentation"
+        - "Apps and dashboards"
+        - "Tools"
+        - "Slides"
+        - "Games and interactive stories"
+        - "Functions and APIs"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: "One sentence: what it builds, and why an AI assistant can deploy it in one request."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The project is open source and had a commit in the last 12 months.
+          required: true
+        - label: It builds to a folder with index.html at its root, or to a single function.
+          required: true
