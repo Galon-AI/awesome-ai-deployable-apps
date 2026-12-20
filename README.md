@@ -75,6 +75,7 @@ Each line gives the build command, the folder to deploy and the license, so your
 - [JupyterLite](https://github.com/jupyterlite/jupyterlite) - JupyterLab running entirely in the browser. Build with `jupyter lite build`, deploy `_output` (BSD-3-Clause).
 - [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebooks that export to WebAssembly. Build with `marimo export html-wasm notebook.py -o dist`, deploy `dist` (Apache-2.0).
 - [Observable Framework](https://github.com/observablehq/framework) - Static site generator for data apps, dashboards and reports. Build with `npm run build`, deploy `dist` (ISC).
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [stlite](https://github.com/whitphx/stlite) - Streamlit apps running in the browser with Pyodide. No build step, deploy the folder with `index.html` (Apache-2.0).
 
 ## Tools
